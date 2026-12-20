@@ -1,0 +1,24 @@
+Name: OISD NSFW blocklist
+Short Name: oisd
+URL: https://oisd.nl/
+Version: 202612200112
+Date: 2026-12-20
+Update Mechanism: Manual
+License: GPL-3.0
+License File: SOURCE, LICENSE
+Security Critical: no
+Shipped: yes
+
+Description:
+The "oisd nsfw" domain list by Stephan van Ruth (https://oisd.nl,
+https://github.com/sjhgvr/oisd), licensed under the GNU General Public License
+v3.0. Guided Faith Browser uses it to block adult sites.
+
+Local Modifications:
+The list is adapted, not copied: //guided_faith/tools/refresh_blocklist.py
+merges it with the UT1 and HaGeZi lists, normalizes the names, removes the
+names in //guided_faith/data/blocklist/allowlist.txt and encodes the result as
+DAFSA shards. The merged shards and index.json in
+//guided_faith/data/blocklist are licensed under GPL-3.0. They are separate
+data files that the browser reads. Their source, and how to get it:
+//guided_faith/docs/blocklist_sources.md.

@@ -1,0 +1,32 @@
+Guided Faith blocklist
+Copyright 2026 Digital Tsunami LLC
+
+The data files in guided_faith/data/blocklist are adapted from the lists
+below: merged, names normalized, names already covered by a listed parent and
+the names in allowlist.txt removed, and the rest encoded. The result is
+licensed under the GNU General Public License v3.0 (LICENSE). The dates and
+versions of the lists are in guided_faith/data/blocklist/version.json.
+
+UT1 blacklists (adult, gambling)
+  The "adult" and "gambling" domain lists of the UT1 blacklists, by Fabrice
+  Prigent, Universite Toulouse 1 Capitole, licensed under the Creative Commons
+  Attribution-ShareAlike 4.0 International license.
+  https://dsi.ut-capitole.fr/blacklists/
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Licence text: guided_faith/third_party/ut1/LICENSE
+  CC BY-SA 4.0 allows adaptations to be licensed under GPL-3.0.
+
+OISD NSFW
+  The "oisd nsfw" domain list by Stephan van Ruth (https://oisd.nl,
+  https://github.com/sjhgvr/oisd), licensed under the GNU General Public
+  License v3.0.
+  Licence text: guided_faith/third_party/oisd/LICENSE
+
+HaGeZi Gambling medium
+  The "HaGeZi's Gambling medium" domain list from HaGeZi's DNS Blocklists
+  (https://github.com/hagezi/dns-blocklists), licensed under the GNU General
+  Public License v3.0.
+  Licence text: guided_faith/third_party/hagezi/LICENSE
+
+The encoder, net/tools/dafsa/make_dafsa.py, is Copyright 2014 The Chromium
+Authors, under a BSD-style license: net/tools/dafsa/LICENSE.

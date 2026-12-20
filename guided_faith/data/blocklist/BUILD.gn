@@ -1,0 +1,39 @@
+# Copyright 2026 Digital Tsunami LLC
+
+# The bundled blocklist (sources and licences:
+# //guided_faith/docs/blocklist_sources.md). Built offline by
+# //guided_faith/tools/refresh_blocklist.py; copied next to the
+# browser binaries, where ContentFilterService loads it from
+# base::DIR_ASSETS/guided_faith_blocklist.
+copy("blocklist") {
+  sources = [
+    "index.json",
+    "shard_00.dafsa",
+    "shard_01.dafsa",
+    "shard_02.dafsa",
+    "shard_03.dafsa",
+    "shard_04.dafsa",
+    "shard_05.dafsa",
+    "shard_06.dafsa",
+    "shard_07.dafsa",
+    "shard_08.dafsa",
+    "shard_09.dafsa",
+    "shard_10.dafsa",
+    "shard_11.dafsa",
+    "shard_12.dafsa",
+    "shard_13.dafsa",
+    "shard_14.dafsa",
+    "shard_15.dafsa",
+    "shard_16.dafsa",
+    "shard_17.dafsa",
+    "shard_18.dafsa",
+    "shard_19.dafsa",
+    "shard_20.dafsa",
+    "shard_21.dafsa",
+    "shard_22.dafsa",
+    "shard_23.dafsa",
+    "shard_24.dafsa",
+    "shard_25.dafsa",
+  ]
+  outputs = [ "$root_out_dir/guided_faith_blocklist/{{source_file_part}}" ]
+}

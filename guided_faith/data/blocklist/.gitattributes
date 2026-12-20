@@ -1,0 +1,2 @@
+# Built shards: never convert line endings or diff as text.
+*.dafsa binary

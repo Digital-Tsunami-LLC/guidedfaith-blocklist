@@ -1,0 +1,26 @@
+Name: UT1 blacklists (adult, gambling)
+Short Name: ut1
+URL: https://dsi.ut-capitole.fr/blacklists/
+Version: 2026-12-18
+Date: 2026-12-18
+Update Mechanism: Manual
+License: CC-BY-SA-4.0
+License File: SOURCE, LICENSE
+Security Critical: no
+Shipped: yes
+
+Description:
+The "adult" and "gambling" domain lists of the UT1 blacklists, by Fabrice
+Prigent, Universite Toulouse 1 Capitole, licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International license. Guided Faith Browser uses
+them to block sites in those categories.
+
+Local Modifications:
+The lists are adapted, not copied: //guided_faith/tools/refresh_blocklist.py
+merges them with the OISD and HaGeZi lists, normalizes the names (lowercase,
+punycode, no trailing dot), drops invalid names, names already covered by a
+listed parent and the names in //guided_faith/data/blocklist/allowlist.txt,
+and encodes the rest as DAFSA shards with a category bit per name. The shards
+and index.json in //guided_faith/data/blocklist are licensed under GPL-3.0, a
+license CC BY-SA 4.0 allows for adaptations. List dates are in index.json
+("sources").

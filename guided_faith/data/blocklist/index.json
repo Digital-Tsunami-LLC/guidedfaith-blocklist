@@ -1,0 +1,249 @@
+{
+ "categories": {
+  "adult": 1,
+  "gambling": 2
+ },
+ "entries": 5126045,
+ "format": 1,
+ "license": "GPL-3.0 (adapted from UT1, OISD and HaGeZi, see //guided_faith/docs/blocklist_sources.md)",
+ "shards": [
+  {
+   "bytes": 585096,
+   "entries": 200000,
+   "file": "shard_00.dafsa",
+   "first": "0.071.98.94",
+   "last": "az.oc.topsgolb.esuohemagaimty",
+   "sha256": "643de6672d0f79bcf3d1b7de7f309553d5e6b8131c20df07c3aaaa5a977efdfc"
+  },
+  {
+   "bytes": 653988,
+   "entries": 200000,
+   "file": "shard_01.dafsa",
+   "first": "az.oc.topsgolb.esuoheraw-xes",
+   "last": "ea.topsgolb.feihcehtdnaydal",
+   "sha256": "b5b03863b6d6502e387e9d32b712878444c474407bc843002768318f1abec37b"
+  },
+  {
+   "bytes": 689386,
+   "entries": 200000,
+   "file": "shard_02.dafsa",
+   "first": "ea.topsgolb.feihcsimbus",
+   "last": "ee.moc.topsgolb.ecnadnopserrocenu",
+   "sha256": "a13b8c736485746f1eb14e9970dc35f6fcf9a462727a584849e2d15c2e6c0f57"
+  },
+  {
+   "bytes": 576447,
+   "entries": 200000,
+   "file": "shard_03.dafsa",
+   "first": "ee.moc.topsgolb.ecnadpal",
+   "last": "ep.topsgolb.odiroloc4x3ur.topsgolb.nuf4mus3",
+   "sha256": "d114eaba5e64c424399a3924168a3226a31ebc27b2f63e9b056176355a82e68b"
+  },
+  {
+   "bytes": 600335,
+   "entries": 200000,
+   "file": "shard_04.dafsa",
+   "first": "ep.topsgolb.oditnesoxes-oznek",
+   "last": "ge.moc.topsgolb.sweiversdvdgnitriuqs",
+   "sha256": "baa997d6525ada0f541dbc1ee75c387b2db77113544d0c248e8d67e548ccc828"
+  },
+  {
+   "bytes": 666243,
+   "entries": 200000,
+   "file": "shard_05.dafsa",
+   "first": "ge.moc.topsgolb.sweiversdvdstohsmuc",
+   "last": "gu.topsgolb.tluda-macbew",
+   "sha256": "170214505286d7b2886b3d65a269e2366eb2273a0b2809a60fd22405f7c8b13e"
+  },
+  {
+   "bytes": 540738,
+   "entries": 200000,
+   "file": "shard_06.dafsa",
+   "first": "gu.topsgolb.tluda-na-gnieb-rof-ega-lagel",
+   "last": "is.topsgolb.edobdeelyrsrm",
+   "sha256": "bdc3f72d06ce61e005c5fc2e6837ef5eabcaac712c7f7e1ea72bcc551b00095c"
+  },
+  {
+   "bytes": 513030,
+   "entries": 200000,
+   "file": "shard_07.dafsa",
+   "first": "is.topsgolb.edobedacob",
+   "last": "km.topsgolb.seirots-acitore-eegadnob",
+   "sha256": "a4ed4e33f59da5bde52f211af3d30b1cf010c229d40e1ed5f4de659f920798e7"
+  },
+  {
+   "bytes": 612785,
+   "entries": 200000,
+   "file": "shard_08.dafsa",
+   "first": "km.topsgolb.seirots-acitoretil",
+   "last": "la.topsgolb.wislff-yrellag-xxx",
+   "sha256": "d41f3a1b05e08f80459a59fcd27a4a6bc37868a52b98104b1ee74bbf16f01a3a"
+  },
+  {
+   "bytes": 619388,
+   "entries": 200000,
+   "file": "shard_09.dafsa",
+   "first": "la.topsgolb.wiy-seirellag-ebab",
+   "last": "ln.topstrats.macbew-evil-evilrebma",
+   "sha256": "ef42002f7a55f59a46c2753123c5b1d3129b1fe94e4a552e328025b49ea5da68"
+  },
+  {
+   "bytes": 1286749,
+   "entries": 200000,
+   "file": "shard_10.dafsa",
+   "first": "ln.topstrats.macbew-evil-geilahtan",
+   "last": "moc.edunemhctaw.rebma",
+   "sha256": "f693cca0c7980e0ad4c9bd406dcc5013d0e9316f61e3f3a17f79d5e1635889bd"
+  },
+  {
+   "bytes": 1170133,
+   "entries": 200000,
+   "file": "shard_11.dafsa",
+   "first": "moc.edunemina",
+   "last": "moc.onisac42tfird",
+   "sha256": "eb834e20c42b3c8258b4cdad6b922afbe6c57cc1fa16f35b48a6f42dad8bbf41"
+  },
+  {
+   "bytes": 1394529,
+   "entries": 200000,
+   "file": "shard_12.dafsa",
+   "first": "moc.onisac42v",
+   "last": "moc.rlbmut.wbb-su",
+   "sha256": "8163691208e675f5a49cb3a9b9a9d93651508d2c5d66aa3a6ac8f1117878ced5"
+  },
+  {
+   "bytes": 1207726,
+   "entries": 200000,
+   "file": "shard_13.dafsa",
+   "first": "moc.rlbmut.wbb-suoiciled",
+   "last": "moc.topsgolb.mocsessalgnodemaerc",
+   "sha256": "d209a3a50defa7946345d29098e1f4f6920903ac5df72a499022c6842dacb5db"
+  },
+  {
+   "bytes": 1574537,
+   "entries": 200000,
+   "file": "shard_14.dafsa",
+   "first": "moc.topsgolb.mocsetamenohp",
+   "last": "nedrag.9sup8c",
+   "sha256": "ca52775ac08013bdce878f9016878da8973b5b7a9ae7abea8bdafe5ca18fca0c"
+  },
+  {
+   "bytes": 696938,
+   "entries": 200000,
+   "file": "shard_15.dafsa",
+   "first": "nedrag.9swk3c8",
+   "last": "ofni.ssikovoremekiktutitsorp",
+   "sha256": "38bc2e5838e10cdeaa5dcfe19fcdb1e18d6b7ec23a0d44cfc51023d508875d22"
+  },
+  {
+   "bytes": 689252,
+   "entries": 200000,
+   "file": "shard_16.dafsa",
+   "first": "ofni.ssikyramasiktutitsorp",
+   "last": "pohs.17onropkad7",
+   "sha256": "315c171acd70fefca6706d8f92cfe1dab8613b13959c7faf0269c052ced976a2"
+  },
+  {
+   "bytes": 996800,
+   "entries": 200000,
+   "file": "shard_17.dafsa",
+   "first": "pohs.19amaronrop",
+   "last": "rf.topsgolb.wowsnaisa",
+   "sha256": "af48808fbd2dda679f2ac0f41651eb1d36d0d8342bfc1bf3a1d09049d5542789"
+  },
+  {
+   "bytes": 573579,
+   "entries": 200000,
+   "file": "shard_18.dafsa",
+   "first": "rf.topsgolb.wozsezr-ikwoliwhc-repus",
+   "last": "sbs.385ugr",
+   "sha256": "f5d2805f12a5be8a3b8518906feaacef433f48eb84817bf3aa6cd4cc317473ff"
+  },
+  {
+   "bytes": 663934,
+   "entries": 200000,
+   "file": "shard_19.dafsa",
+   "first": "sbs.385wgz",
+   "last": "ta.oc.topsgolb.trocseelameftnednepednissalchgih",
+   "sha256": "d8a2af48cf13b7f8c5c57fdf6e3192649fad71eb39a60b6509d9c171dc86d7ed"
+  },
+  {
+   "bytes": 881494,
+   "entries": 200000,
+   "file": "shard_20.dafsa",
+   "first": "ta.oc.topsgolb.trocseelamehsnodnol",
+   "last": "tm.moc.topsgolb.34xip",
+   "sha256": "4b8e165c07525f9b01226f9cd3ab1f7c1d36da09333a4c72984170ef76ba0032"
+  },
+  {
+   "bytes": 588234,
+   "entries": 200000,
+   "file": "shard_21.dafsa",
+   "first": "tm.moc.topsgolb.35-lufituaeb",
+   "last": "uh.topsgolb.htabmuc",
+   "sha256": "efc332185ceaad6315371e25803129c5c1426fea68a390dbef5cfecf8ed39c90"
+  },
+  {
+   "bytes": 1044901,
+   "entries": 200000,
+   "file": "shard_22.dafsa",
+   "first": "uh.topsgolb.htabniaibur",
+   "last": "ved.segap.dadnropeerf",
+   "sha256": "7c6e734442105548e045460d34f638fa7ea9c2a799a5979d0b97b44460c5a223"
+  },
+  {
+   "bytes": 716187,
+   "entries": 200000,
+   "file": "shard_23.dafsa",
+   "first": "ved.segap.dadnropemoh",
+   "last": "yc.moc.topsgolb.amoremmefruopetteliot",
+   "sha256": "e0f00ef977cdf249ddd93660e83e2f37bb675bbc587aeac75581e725de154cee"
+  },
+  {
+   "bytes": 488977,
+   "entries": 200000,
+   "file": "shard_24.dafsa",
+   "first": "yc.moc.topsgolb.amorxairad",
+   "last": "zc.topsgolb.seivomfbwen",
+   "sha256": "e187e333815d8460c157e9794c5815962212637636b1f9ce5edbe626beceb112"
+  },
+  {
+   "bytes": 779965,
+   "entries": 126045,
+   "file": "shard_25.dafsa",
+   "first": "zc.topsgolb.seivomftluda",
+   "last": "zzub.zzzijuoy",
+   "sha256": "d27f7113444d5b37513f53064aa7325604ae2a5a71cb94685cae99ff05a67906"
+  }
+ ],
+ "sources": [
+  {
+   "category": "adult",
+   "date": "2026-12-18",
+   "id": "ut1-adult",
+   "url": "https://dsi.ut-capitole.fr/blacklists/download/adult.tar.gz",
+   "version": "2026-12-18"
+  },
+  {
+   "category": "adult",
+   "date": "2026-12-20",
+   "id": "oisd-nsfw",
+   "url": "https://nsfw.oisd.nl/domainswild2",
+   "version": "202612200112"
+  },
+  {
+   "category": "gambling",
+   "date": "2026-12-17",
+   "id": "ut1-gambling",
+   "url": "https://dsi.ut-capitole.fr/blacklists/download/gambling.tar.gz",
+   "version": "2026-12-17"
+  },
+  {
+   "category": "gambling",
+   "date": "2026-12-19",
+   "id": "hagezi-gambling",
+   "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.medium-onlydomains.txt",
+   "version": "2026.1219.2313.35"
+  }
+ ]
+}

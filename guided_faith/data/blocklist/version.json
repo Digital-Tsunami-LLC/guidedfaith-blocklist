@@ -1,0 +1,70 @@
+{
+ "refreshed": "2026-12-19",
+ "categories": {
+  "adult": {
+   "domains": 4925561,
+   "sources": {
+    "ut1-adult": {
+     "url": "https://dsi.ut-capitole.fr/blacklists/download/adult.tar.gz",
+     "date": "2026-12-18",
+     "version": "2026-12-18",
+     "domains": 4599288
+    },
+    "oisd-nsfw": {
+     "url": "https://nsfw.oisd.nl/domainswild2",
+     "date": "2026-12-20",
+     "version": "202612200112",
+     "domains": 458116
+    }
+   }
+  },
+  "gambling": {
+   "domains": 203256,
+   "sources": {
+    "ut1-gambling": {
+     "url": "https://dsi.ut-capitole.fr/blacklists/download/gambling.tar.gz",
+     "date": "2026-12-17",
+     "version": "2026-12-17",
+     "domains": 95194
+    },
+    "hagezi-gambling": {
+     "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.medium-onlydomains.txt",
+     "date": "2026-12-19",
+     "version": "2026.1219.2313.35",
+     "domains": 120121
+    }
+   }
+  }
+ },
+ "allowlist": {
+  "names": 154,
+  "removed": [
+   {
+    "name": "365scores.com",
+    "source": "hagezi-gambling",
+    "for": "365scores.com"
+   },
+   {
+    "name": "37games.com",
+    "source": "hagezi-gambling",
+    "for": "37games.com"
+   },
+   {
+    "name": "aiscore.com",
+    "source": "hagezi-gambling",
+    "for": "aiscore.com"
+   },
+   {
+    "name": "meituan.net",
+    "source": "oisd-nsfw",
+    "for": "meituan.net"
+   },
+   {
+    "name": "nease.net",
+    "source": "oisd-nsfw",
+    "for": "nease.net"
+   }
+  ]
+ },
+ "entries": 5126045
+}

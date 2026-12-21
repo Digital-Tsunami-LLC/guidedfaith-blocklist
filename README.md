@@ -19,11 +19,20 @@ sources and their licences are in `NOTICE`.
 | `guided_faith/data/blocklist/allowlist.txt` | Names taken out of the lists, so that they are never blocked |
 | `guided_faith/tools/refresh_blocklist.py` | Downloads the lists, merges them, checks them and writes the data files |
 | `guided_faith/tools/blocklist/` | The modules it uses |
+| `sources/` | The original downloaded lists, one folder per refresh date |
 | `guided_faith/third_party/` | Credit and licence of each source list |
 | `net/tools/dafsa/` | The encoder, from the Chromium project, with its licence |
 
 The folders are laid out as in the browser's source, because the scripts find
 each other by these paths.
+
+## Original lists
+
+Original downloaded lists used to build this release (GPL-3.0 source):
+[sources/2026-12-19](https://github.com/Digital-Tsunami-LLC/guidedfaith-blocklist/tree/main/sources/2026-12-19)
+
+UT1 (adult, gambling), OISD NSFW and HaGeZi Gambling medium, unchanged, each
+compressed with gzip. Dates, versions and counts: `sources/README.md`.
 
 ## Data format
 
@@ -41,5 +50,6 @@ python3 -I guided_faith/tools/refresh_blocklist.py
 ```
 
 It downloads the newest lists from the addresses in `version.json`, so the
-result is as new as those lists. Add `--check` to download and check without
+result is as new as those lists. It keeps the downloaded lists in a zip file in
+the current folder. Add `--check` to download and check without
 changing anything.

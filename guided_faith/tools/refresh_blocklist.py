@@ -29,12 +29,16 @@ doesn't touch them.
 --check downloads and checks, and changes nothing.
 --review FILE also writes a report of popular sites that the other lists
   block and UT1 doesn't, for a person to look through.
---save-inputs FILE.zip keeps the downloaded lists: they are the source of the
-  GPL-3.0 data we ship (guided_faith/docs/blocklist_sources.md).
+--save-inputs FILE.zip is where the downloaded lists are kept: they are the
+  source of the GPL-3.0 data we ship (guided_faith/docs/blocklist_sources.md).
+  Without it, a refresh saves blocklist-inputs-DATE.zip in the current folder.
+--publish-inputs DIR also writes them to DIR/DATE, one .txt.gz per list, for
+  the sources folder of the public repo. Only when the refresh succeeds.
 """
 
 import argparse
 import datetime
+import gzip
 import json
 import os
 import re
@@ -53,6 +57,8 @@ DATA_DIR = os.path.join(GUIDED_FAITH, 'data', 'blocklist')
 THIRD_PARTY = os.path.join(GUIDED_FAITH, 'third_party')
 ALLOWLIST = os.path.join(DATA_DIR, 'allowlist.txt')
 VERSION_FILE = 'version.json'
+# GitHub refuses files over 100 MB.
+MAX_PUBLISHED_BYTES = 90 * 1000 * 1000
 
 MAX_SHRINK = 0.05
 MUST_BLOCK = {
@@ -167,6 +173,31 @@ def write_text(path, text):
         f.write(text)
 
 
+def save_inputs(path, source_ids, downloads):
+    """Keeps the downloaded lists in a zip."""
+    with zipfile.ZipFile(path, 'w', zipfile.ZIP_DEFLATED) as archive:
+        for source_id in source_ids:
+            name = source_id + '.txt'
+            archive.write(os.path.join(downloads, name), name)
+    print(f'Saved the downloaded lists: {path}')
+
+
+def compress_inputs(out_dir, source_ids, downloads):
+    """Writes each downloaded list to `out_dir` as .txt.gz, without its path
+    or time. Raises if one is too large for the public repo."""
+    os.makedirs(out_dir, exist_ok=True)
+    for source_id in source_ids:
+        path = os.path.join(out_dir, source_id + '.txt.gz')
+        with (
+            open(os.path.join(downloads, source_id + '.txt'), 'rb') as src,
+            open(path, 'wb') as raw,
+            gzip.GzipFile('', 'wb', 9, raw, mtime=0) as dst,
+        ):
+            shutil.copyfileobj(src, dst)
+        if os.path.getsize(path) > MAX_PUBLISHED_BYTES:
+            raise RuntimeError(f'{path}: too large for the public repo')
+
+
 def install(staging, version):
     """Replaces the checked-in list with the one in `staging`."""
     shards = sorted(f for f in os.listdir(staging) if f.endswith('.dafsa'))
@@ -223,7 +254,14 @@ def main():
     )
     parser.add_argument('--review', metavar='FILE', help='write the report')
     parser.add_argument(
-        '--save-inputs', metavar='FILE.zip', help='keep the downloaded lists'
+        '--save-inputs',
+        metavar='FILE.zip',
+        help='where to keep the downloaded lists',
+    )
+    parser.add_argument(
+        '--publish-inputs',
+        metavar='DIR',
+        help='also write them to DIR/DATE for the public repo',
     )
     parser.add_argument('--jobs', type=int, default=8)
     args = parser.parse_args()
@@ -300,13 +338,12 @@ def main():
             f'{stats["dropped_redundant"]:,} already covered)',
             flush=True,
         )
-        if args.save_inputs:
-            with zipfile.ZipFile(
-                args.save_inputs, 'w', zipfile.ZIP_DEFLATED
-            ) as archive:
-                for source_id in names:
-                    file_name = source_id + '.txt'
-                    archive.write(os.path.join(downloads, file_name), file_name)
+        today = version['refreshed']
+        inputs_zip = args.save_inputs
+        if not inputs_zip and not args.check:
+            inputs_zip = f'blocklist-inputs-{today}.zip'
+        if inputs_zip:
+            save_inputs(inputs_zip, names, downloads)
         if args.review:
             blocklist_review.write(args.review, names, downloads)
 
@@ -321,6 +358,11 @@ def main():
         print('All checks passed.', flush=True)
         if args.check:
             return 0
+        if args.publish_inputs:
+            # First, so that a failure here leaves the old list in place.
+            out_dir = os.path.join(args.publish_inputs, today)
+            compress_inputs(out_dir, names, downloads)
+            print(f'For the public repo: {out_dir}')
         build_blocklist.build(
             entries,
             build_blocklist.DEFAULT_SHARD_SIZE,

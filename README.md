@@ -15,6 +15,7 @@ sources and their licences are in `NOTICE`.
 | Path | What it is |
 |---|---|
 | `guided_faith/data/blocklist/` | The data files exactly as the browser ships them: `index.json` and `shard_NN.dafsa` |
+| `guided_faith/data/blocklist/index.sha256` | SHA-256 of `index.json`. The browser has this value built in and runs its filter only with these exact files: if any file is changed or missing it blocks all websites and asks to be reinstalled. To use changed data, rebuild with your own `index.json` and `index.sha256` |
 | `guided_faith/data/blocklist/version.json` | Sources, dates and counts of this version |
 | `guided_faith/data/blocklist/allowlist.txt` | Names taken out of the lists, so that they are never blocked |
 | `guided_faith/tools/refresh_blocklist.py` | Downloads the lists, merges them, checks them and writes the data files |

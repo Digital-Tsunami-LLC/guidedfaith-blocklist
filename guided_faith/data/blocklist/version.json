@@ -1,37 +1,37 @@
 {
- "refreshed": "2026-12-19",
+ "refreshed": "2026-12-21",
  "categories": {
   "adult": {
-   "domains": 4925561,
+   "domains": 4958340,
    "sources": {
     "ut1-adult": {
      "url": "https://dsi.ut-capitole.fr/blacklists/download/adult.tar.gz",
-     "date": "2026-12-18",
-     "version": "2026-12-18",
+     "date": "2026-12-21",
+     "version": "2026-12-21",
      "domains": 4599288
     },
     "oisd-nsfw": {
      "url": "https://nsfw.oisd.nl/domainswild2",
-     "date": "2026-12-20",
-     "version": "202612200112",
-     "domains": 458116
+     "date": "2026-12-22",
+     "version": "202612220414",
+     "domains": 490944
     }
    }
   },
   "gambling": {
-   "domains": 203256,
+   "domains": 203777,
    "sources": {
     "ut1-gambling": {
      "url": "https://dsi.ut-capitole.fr/blacklists/download/gambling.tar.gz",
-     "date": "2026-12-17",
-     "version": "2026-12-17",
+     "date": "2026-12-21",
+     "version": "2026-12-21",
      "domains": 95194
     },
     "hagezi-gambling": {
      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.medium-onlydomains.txt",
-     "date": "2026-12-19",
-     "version": "2026.1219.2313.35",
-     "domains": 120121
+     "date": "2026-12-21",
+     "version": "2026.1221.2313.13",
+     "domains": 120263
     }
    }
   }
@@ -66,5 +66,5 @@
    }
   ]
  },
- "entries": 5126045
+ "entries": 5159314
 }

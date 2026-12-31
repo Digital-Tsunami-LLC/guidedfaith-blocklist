@@ -1,4 +1,6 @@
-# Sites the blocklist must never block. Reviewed by Guided Faith.
+# Sites the blocklist must never block. Made by
+# guided_faith/tools/blocklist/make_allowlist.py: change that script
+# or our own lists, not this file. Reviewed by Guided Faith.
 #
 # Each name also covers its www. name. It does not cover other
 # subdomains: one that a list names stays blocked. "*.name" covers

@@ -37,3 +37,29 @@ copy("blocklist") {
   ]
   outputs = [ "$root_out_dir/guided_faith_blocklist/{{source_file_part}}" ]
 }
+
+# The SHA-256 of index.json, compiled into the browser: ContentFilterService
+# refuses (fails closed on) any other index.json, and index.json holds each
+# shard's SHA-256. Stops the build if index.sha256 (written by
+# refresh_blocklist.py) doesn't match index.json.
+action("index_hash_header") {
+  script = "//guided_faith/tools/blocklist/make_index_hash_header.py"
+  inputs = [
+    "index.json",
+    "index.sha256",
+  ]
+  outputs = [ "$target_gen_dir/blocklist_index_hash.h" ]
+  args = [
+    "--index",
+    rebase_path("index.json", root_build_dir),
+    "--hash-file",
+    rebase_path("index.sha256", root_build_dir),
+    "--output",
+    rebase_path(outputs[0], root_build_dir),
+  ]
+}
+
+source_set("index_hash") {
+  sources = [ "$target_gen_dir/blocklist_index_hash.h" ]
+  public_deps = [ ":index_hash_header" ]
+}

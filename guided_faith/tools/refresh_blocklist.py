@@ -232,7 +232,7 @@ def install(staging, version):
     for name in os.listdir(DATA_DIR):
         if name.endswith('.dafsa'):
             os.remove(os.path.join(DATA_DIR, name))
-    for name in ['index.json'] + shards:
+    for name in ['index.json', build_blocklist.INDEX_HASH_FILE] + shards:
         shutil.copyfile(
             os.path.join(staging, name), os.path.join(DATA_DIR, name)
         )

@@ -16,6 +16,9 @@ Output (in --out-dir):
                   name's value is a category bit mask (1 adult, 2 gambling).
   index.json      Shard files, their first/last reversed name, SHA-256 and
                   entry counts, plus where the lists came from.
+  index.sha256    SHA-256 of index.json (hex). The build compiles it into
+                  the browser, which refuses (fails closed on) any other
+                  index.json.
 
 A lookup reverses each label suffix of a host, finds the one shard whose
 [first, last] range holds it and looks it up there. Shards are contiguous
@@ -48,6 +51,7 @@ import make_dafsa  # pylint: disable=wrong-import-position
 # (make_dafsa); keep in sync with guided_faith::content_filter::Category.
 CATEGORIES = {'adult': 1, 'gambling': 2}
 INDEX_FORMAT = 1
+INDEX_HASH_FILE = 'index.sha256'
 
 # The source lists. 'id' names the list in version.json and its credit in
 # //guided_faith/third_party/<credit>. To stop using a list, set 'enabled' to
@@ -375,9 +379,17 @@ def build(entries, shard_size, jobs, out_dir, sources):
         'entries': len(keys),
         'shards': shards,
     }
-    with open(os.path.join(out_dir, 'index.json'), 'w', newline='\n') as f:
+    index_path = os.path.join(out_dir, 'index.json')
+    with open(index_path, 'w', newline='\n') as f:
         json.dump(index, f, indent=1, sort_keys=True)
         f.write('\n')
+    # The browser checks index.json against this hash, built into the program
+    # (make_index_hash_header.py), and each shard against index.json.
+    with open(index_path, 'rb') as f:
+        index_hash = hashlib.sha256(f.read()).hexdigest()
+    hash_path = os.path.join(out_dir, INDEX_HASH_FILE)
+    with open(hash_path, 'w', newline='\n') as f:
+        f.write(index_hash + '\n')
     total = sum(s['bytes'] for s in shards)
     print(f'Wrote {len(shards)} shards, {total / 2**20:.2f} MB, to {out_dir}')
 

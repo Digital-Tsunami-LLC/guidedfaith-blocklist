@@ -30,7 +30,7 @@ each other by these paths.
 ## Original lists
 
 Original downloaded lists used to build this release (GPL-3.0 source):
-[sources/2026-12-19](https://github.com/Digital-Tsunami-LLC/guidedfaith-blocklist/tree/main/sources/2026-12-19)
+[sources/2026-12-21](https://github.com/Digital-Tsunami-LLC/guidedfaith-blocklist/tree/main/sources/2026-12-21)
 
 UT1 (adult, gambling), OISD NSFW and HaGeZi Gambling medium, unchanged, each
 compressed with gzip. Dates, versions and counts: `sources/README.md`.
